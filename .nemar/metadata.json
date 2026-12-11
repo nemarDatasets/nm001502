@@ -1,0 +1,97 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Esposito, Gianluca": {
+      "orcid": "0000-0002-9442-0254",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    },
+    "Michelle, Neoh": {
+      "orcid": "0000-0001-5960-1634",
+      "affiliations": [
+        {
+          "name": "Nanyang Technological University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21979/n9/jhhbxb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0229316",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001502",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001502",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Nanyang Technological University",
+      "award_number": "SUG 2015"
+    },
+    {
+      "funder_name": "Nanyang Technological University",
+      "award_number": "NAP-SUG"
+    }
+  ],
+  "title": "Disapproval from romantic partners, friends and parents: source of criticism regulates prefrontal cortex activity",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "74.15 MB (51 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 50 young adults who read vignettes of criticism from romantic partners, friends and parents. It examines how the source of criticism modulates prefrontal cortex activity. The data were recorded with a NIRx NIRSport 8x8 system (760/850 nm, 7.8125 Hz) and converted to BIDS-NIRS (SNIRF) from the original public release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while participants read criticism vignettes attributed to a romantic partner, a friend, or a parent. Stimulus order was counterbalanced across three orders. NIRx exports were converted to SNIRF 1.1 without filtering or resampling, and template optode positions from the NIRStar probeInfo files were included.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "criticism"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "social relationships"
+    },
+    {
+      "term": "emotion regulation"
+    }
+  ],
+  "source_hash": "dc834f24c8aa7f65b40f9d647300dc349e9102f3e56452b0b88208b1b4c4fde0"
+}
