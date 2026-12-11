@@ -1,0 +1,38 @@
+{
+  "Name": "Disapproval from romantic partners, friends and parents: source of criticism regulates prefrontal cortex activity",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Esposito, Gianluca",
+    "Michelle, Neoh"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21979/n9/jhhbxb",
+    "https://doi.org/10.1371/journal.pone.0229316"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "73d18a11e3",
+      "CodeURL": "https://github.com/nemarDatasets/nm000748/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.21979/N9/JHHBXB",
+      "DOI": "10.21979/n9/jhhbxb",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0229316).",
+  "EthicsApprovals": [
+    "The study was approved by the Psychology Programme Ethics Committee at the Nanyang Technological University"
+  ],
+  "Funding": [
+    "Nanyang Technological University, SUG 2015",
+    "Nanyang Technological University, NAP-SUG"
+  ],
+  "Version": "1.0.0"
+}
