@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Disapproval from romantic partners, friends and parents: source of criticism regulates prefrontal cortex activity",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 50 young adults who read vignettes containing criticism from romantic partners, friends and parents. It examines how the source of criticism modulates prefrontal cortex activity. Data were recorded with a NIRx NIRSport 8x8 system and converted to BIDS-NIRS (SNIRF format) from the public DR-NTU release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while participants completed a criticism task. Criticism was presented in three relationship conditions (romantic partner, friend, parent), with the order counterbalanced across participants. Raw NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Esposito, Gianluca": {
       "orcid": "0000-0002-9442-0254",
@@ -19,6 +24,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "criticism"
+    },
+    {
+      "term": "social cognition"
+    },
+    {
+      "term": "interpersonal relationships"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.21979/n9/jhhbxb",
@@ -39,6 +66,11 @@
       "identifier": "https://nemar.org/dataset/nm001502",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2020.02.05.935460",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -51,14 +83,11 @@
       "award_number": "NAP-SUG"
     }
   ],
-  "title": "Disapproval from romantic partners, friends and parents: source of criticism regulates prefrontal cortex activity",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "74.15 MB (51 files)"
   ],
@@ -69,29 +98,5 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 50 young adults who read vignettes of criticism from romantic partners, friends and parents. It examines how the source of criticism modulates prefrontal cortex activity. The data were recorded with a NIRx NIRSport 8x8 system (760/850 nm, 7.8125 Hz) and converted to BIDS-NIRS (SNIRF) from the original public release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while participants read criticism vignettes attributed to a romantic partner, a friend, or a parent. Stimulus order was counterbalanced across three orders. NIRx exports were converted to SNIRF 1.1 without filtering or resampling, and template optode positions from the NIRStar probeInfo files were included.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "criticism"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "social relationships"
-    },
-    {
-      "term": "emotion regulation"
-    }
-  ],
-  "source_hash": "dc834f24c8aa7f65b40f9d647300dc349e9102f3e56452b0b88208b1b4c4fde0"
+  "source_hash": "0d5c1b2271b5ed67c348697a57e388f384a7ca329f3a0ae519805997d6f60875"
 }
