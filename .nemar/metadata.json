@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Disapproval from romantic partners, friends and parents: source of criticism regulates prefrontal cortex activity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 50 young adults who read vignettes containing criticism from romantic partners, friends and parents. It examines how the source of criticism modulates prefrontal cortex activity. Data were recorded with a NIRx NIRSport 8x8 system and converted to BIDS-NIRS (SNIRF format) from the public DR-NTU release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while participants completed a criticism task. Criticism was presented in three relationship conditions (romantic partner, friend, parent), with the order counterbalanced across participants. Raw NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 50 young adults who read vignettes of criticism from romantic partners, friends and parents. It is a BIDS-NIRS (SNIRF) conversion of a public DR-NTU data release. The recordings were made with a NIRx NIRSport 8x8 system with 20 channels at 760 and 850 nm, and they support investigation of how the source of criticism regulates prefrontal responses.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 8x8 system (8 sources, 7 detectors, 20 channels, 760 and 850 nm, 7.8125 Hz) while participants read criticism vignettes attributed to a romantic partner, a friend or a parent. Stimulus order was counterbalanced across participants. Raw NIRx exports were converted to SNIRF 1.1 without filtering or resampling, and template optode positions were taken from the NIRStar probeInfo files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,13 +37,13 @@
       "term": "criticism"
     },
     {
-      "term": "social cognition"
-    },
-    {
-      "term": "interpersonal relationships"
+      "term": "social relationships"
     },
     {
       "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "young adults"
     }
   ],
   "related_identifiers": [
@@ -96,7 +96,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0d5c1b2271b5ed67c348697a57e388f384a7ca329f3a0ae519805997d6f60875"
+  "source_hash": "4338a77a8e7be8350e04b72b0097322471097f76f6867379863a917a65c42a42"
 }
