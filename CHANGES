@@ -1,3 +1,6 @@
+1.0.2 2026-12-16
+  - Fixed README discrepancies to match repository inventory: clarified 50 SNIRF recordings and 40 channels per recording, added missing trigger code 9 in Events, removed stale references to non-existent code/ directories, and removed contradictory NaN optode note.
+
 1.0.1 2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 
