@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Disapproval from romantic partners, friends and parents: source of criticism regulates prefrontal cortex activity",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 50 young adults who read vignettes of criticism from romantic partners, friends and parents. It is a BIDS-NIRS (SNIRF) conversion of a public DR-NTU data release. The recordings were made with a NIRx NIRSport 8x8 system with 20 channels at 760 and 850 nm, and they support investigation of how the source of criticism regulates prefrontal responses.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 8x8 system (8 sources, 7 detectors, 20 channels, 760 and 850 nm, 7.8125 Hz) while participants read criticism vignettes attributed to a romantic partner, a friend or a parent. Stimulus order was counterbalanced across participants. Raw NIRx exports were converted to SNIRF 1.1 without filtering or resampling, and template optode positions were taken from the NIRStar probeInfo files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 50 young adults who read vignettes of criticism from romantic partners, friends and parents. It supports investigation of the neural mechanisms underlying the perception of criticism and how its source modulates prefrontal responses. The data are a BIDS-NIRS (SNIRF) conversion of a public NTU DR-NTU Dataverse release, with raw continuous-wave intensity at 760 and 850 nm.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport 8x8 system (8 sources, 7 detectors, 20 channels, 760/850 nm, 7.8125 Hz) while participants performed a criticism task involving three relationship conditions. Raw NIRx files were converted to SNIRF 1.1 without filtering or resampling, with template optode positions from probeInfo files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
@@ -37,13 +40,10 @@
       "term": "criticism"
     },
     {
-      "term": "social relationships"
+      "term": "social cognition"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "young adults"
+      "term": "interpersonal relationships"
     }
   ],
   "related_identifiers": [
@@ -99,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4338a77a8e7be8350e04b72b0097322471097f76f6867379863a917a65c42a42"
+  "source_hash": "cefe882dce2dce47d649902f83a3072a8b60678f0d9e7319ff4fa6badb9fd859"
 }
